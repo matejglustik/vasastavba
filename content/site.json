@@ -1,0 +1,159 @@
+{
+  "brand": "VAŠA STAVBA",
+  "eyebrow": "ARCHITEKTÚRA / VÝSTAVBA / BÝVANIE",
+  "headline": [
+    "Staviame dnes.",
+    "Tvoríme",
+    "budúcnosť."
+  ],
+  "intro": "Od prvého návrhu po posledný detail. Pozrite sa, ako vzniká váš nový dom.",
+  "cta": "Získať cenovú ponuku",
+  "services_heading": "Od výkopu po kľúče",
+  "projects_heading": "Priestor pre váš príbeh.",
+  "projects_intro": "Ilustračné vizualizácie architektúry – nejde o fotografie dokončených realizácií.",
+  "services": [
+    {
+      "title": "Domy na kľúč",
+      "description": "Jeden partner od projektu po odovzdanie hotového bývania."
+    },
+    {
+      "title": "Hrubé stavby",
+      "description": "Základy, nosné múry, stropy a strecha."
+    },
+    {
+      "title": "Rekonštrukcie",
+      "description": "Domy a byty od jadra po finálne povrchy."
+    },
+    {
+      "title": "Zemné práce",
+      "description": "Výkopy, odvoz zeminy a príprava pozemku."
+    },
+    {
+      "title": "Základové dosky",
+      "description": "Podklad, izolácia, armovanie a betonáž."
+    },
+    {
+      "title": "Murárske práce",
+      "description": "Murivo, priečky a omietky."
+    },
+    {
+      "title": "Zatepľovanie",
+      "description": "Fasádne a strešné izolácie pre nižšie straty tepla."
+    },
+    {
+      "title": "Strechy a krovy",
+      "description": "Krovy, krytiny a klampiarske detaily."
+    },
+    {
+      "title": "Fasády",
+      "description": "Omietky a obklady, ktoré chránia aj vyzerajú."
+    },
+    {
+      "title": "Sadrokartón",
+      "description": "Priečky, podhľady a podkrovia."
+    },
+    {
+      "title": "Interiéry",
+      "description": "Podlahy, stierky, maľby a dokončenie."
+    },
+    {
+      "title": "Dlažby a obklady",
+      "description": "Presné kladenie v kúpeľniach aj na terasách."
+    },
+    {
+      "title": "Demolácie",
+      "description": "Riadené búranie a triedenie sute."
+    },
+    {
+      "title": "Komerčné stavby",
+      "description": "Haly, prevádzky a administratívne objekty."
+    },
+    {
+      "title": "Terénne úpravy",
+      "description": "Vyrovnanie terénu, chodníky a spevnené plochy."
+    },
+    {
+      "title": "Stavebný dozor",
+      "description": "Kontrola kvality, rozpočtu a postupu."
+    },
+    {
+      "title": "Projektovanie",
+      "description": "Návrh, poradenstvo a podklady k povoleniam."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Vila v zeleni",
+      "category": "Domy",
+      "description": "Moderné bývanie s terasou a záhradou. Koncept.",
+      "image": "assets/images/vila.webp"
+    },
+    {
+      "title": "Dom s bazénom",
+      "category": "Domy",
+      "description": "Otvorený priestor a prirodzené prepojenie s exteriérom. Koncept.",
+      "image": "assets/images/bazen.webp"
+    },
+    {
+      "title": "Obnova domu",
+      "category": "Rekonštrukcie",
+      "description": "Nový život pre existujúcu stavbu. Ilustračný projekt.",
+      "image": ""
+    },
+    {
+      "title": "Skladová hala",
+      "category": "Komerčné",
+      "description": "Funkčné riešenie pre podnikanie. Ilustračný projekt.",
+      "image": ""
+    }
+  ],
+  "steps": [
+    "Konzultácia",
+    "Obhliadka",
+    "Cenová ponuka",
+    "Plánovanie",
+    "Realizácia",
+    "Kontrola kvality",
+    "Odovzdanie",
+    "Servis"
+  ],
+  "rates": [
+    {
+      "title": "Dom na kľúč",
+      "price": 1300
+    },
+    {
+      "title": "Hrubá stavba",
+      "price": 650
+    },
+    {
+      "title": "Rekonštrukcia",
+      "price": 520
+    }
+  ],
+  "jobs": [
+    {
+      "title": "Murár",
+      "description": "Murivo, omietky a betonáže. Prax je výhodou."
+    },
+    {
+      "title": "Stavbyvedúci",
+      "description": "Vedenie stavby, termíny a kvalita."
+    },
+    {
+      "title": "Pomocný pracovník",
+      "description": "Pomoc na stavbe, zaučíme vás."
+    }
+  ],
+  "contact_heading": "Každá veľká stavba začína jedným rozhovorom.",
+  "phone": "+421 900 000 000",
+  "email": "info@example.sk",
+  "address": "Sídlo, IČO a DIČ: doplniť",
+  "disclaimer": "Ukážková stránka – kontaktné údaje, pracovné pozície a ceny sú ilustračné.",
+  "privacy": "Údaje z formulára slúžia na vybavenie vášho dopytu. Pred reálnym nasadením doplňte informácie o prevádzkovateľovi, spracovaní a uchovávaní údajov.",
+  "animation_seconds": 44,
+  "autoplay": true,
+  "poster": "assets/images/vila.webp",
+  "comparison_before": "",
+  "comparison_after": ""
+}
