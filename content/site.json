@@ -1,15 +1,15 @@
 {
   "brand": "VAŠA STAVBA",
-  "eyebrow": "ARCHITEKTÚRA / VÝSTAVBA / BÝVANIE",
+  "eyebrow": "VAŠA STAVBA  /  ARCHITEKTÚRA V POHYBE",
   "headline": [
-    "Staviame dnes.",
-    "Tvoríme",
-    "budúcnosť."
+    "Priestor,",
+    "v ktorom",
+    "začína život."
   ],
-  "intro": "Od prvého návrhu po posledný detail. Pozrite sa, ako vzniká váš nový dom.",
+  "intro": "Od prvého výkopu až po posledný detail interiéru. Zažite celý príbeh výstavby v interaktívnej 3D prehliadke.",
   "cta": "Získať cenovú ponuku",
-  "services_heading": "Od výkopu po kľúče",
-  "projects_heading": "Priestor pre váš príbeh.",
+  "services_heading": "Od vízie k bývaniu.",
+  "projects_heading": "Architektúra s charakterom.",
   "projects_intro": "Ilustračné vizualizácie architektúry – nejde o fotografie dokončených realizácií.",
   "services": [
     {
@@ -151,9 +151,21 @@
   "address": "Sídlo, IČO a DIČ: doplniť",
   "disclaimer": "Ukážková stránka – kontaktné údaje, pracovné pozície a ceny sú ilustračné.",
   "privacy": "Údaje z formulára slúžia na vybavenie vášho dopytu. Pred reálnym nasadením doplňte informácie o prevádzkovateľovi, spracovaní a uchovávaní údajov.",
-  "animation_seconds": 44,
+  "animation_seconds": 62,
   "autoplay": true,
   "poster": "assets/images/vila.webp",
   "comparison_before": "",
-  "comparison_after": ""
+  "comparison_after": "",
+  "interior_heading": "Domov sa tvorí v detailoch.",
+  "interior_intro": "Teplé drevo, prírodný kameň a mäkké textílie. Vstúpte do zariadeného prízemia a spoznajte obývaciu zónu, kuchyňu a jedáleň.",
+  "living_label": "Obývačka",
+  "kitchen_label": "Kuchyňa",
+  "dining_label": "Jedáleň",
+  "interior_enabled": true,
+  "living_title": "Obývacia zóna",
+  "living_description": "Modulárna sedačka, dubové stolíky, textílie a lamelová TV stena.",
+  "kitchen_title": "Kuchyňa",
+  "kitchen_description": "Ostrov, kamenná pracovná doska, vstavané spotrebiče a mosadzné detaily.",
+  "dining_title": "Jedáleň",
+  "dining_description": "Šesť miest pri stole, závesné osvetlenie, keramika a živé rastliny."
 }

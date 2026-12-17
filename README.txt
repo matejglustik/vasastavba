@@ -10,3 +10,20 @@ VAŠA STAVBA — kompletný ukážkový web + vlastné CMS
 8. Pred komerčným publikovaním over licencie dodaných Blender modelov a prípadnú požiadavku uviesť autorov. Doplň reálne firemné údaje, ceny, pozície, fotografie a informácie o ochrane údajov.
 
 Súbory: index.html, assets/site.css, assets/app.js, assets/models.js, assets/images/, content/site.json, admin/index.html, admin/admin.css, admin/admin.js, netlify.toml, dakujeme.html.
+
+LUXE EDITION – aktualizácia
+-------------------------
+Nový moderný vzhľad webu, svetlá interiérová sekcia a podrobnejšia
+prehliadka prízemia. assets/interior.js definuje viac než 280
+samostatných častí nábytku a dekorácií; súčasťou oboch 3D rendererov.
+V CMS /admin/ je nová sekcia Interiérová prehliadka – názvy, popisy,
+tlačidlá a zapnutie/vypnutie zariadenia. Celková animácia má 62 s
+(naďalej upraviteľné). Pôvodný 3D model vily, stromov a trávy zachovaný.
+Tlačidlá obývačka/kuchyňa/jedáleň preskočia na záber príslušnej miestnosti.
+Použitý je modelovaný nábytok, nie fotorealistický render; prehliadka
+poschodia nie je súčasťou tejto verzie. Pri výpadku CDN sa použije
+vlastný jednoduchší WebGL renderer; bez WebGL zostane použiteľný web
+s označeným ilustračným obrázkom. WebGL nebolo možné vizuálne otestovať
+v testovacom prehliadači; výsledok over po nasadení v Chrome/Edge a mobile.
+Na komerčné použitie over licencie dodaných Blender modelov a prípadne
+uveď autorov podľa licencií. Zástupné kontakty a ceny nahraď reálnymi.
